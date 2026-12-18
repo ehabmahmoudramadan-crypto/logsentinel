@@ -1,0 +1,550 @@
+{
+  "generated_by": "research/evaluate.ts",
+  "corpus": {
+    "tenant": "ashgrove-logistics",
+    "day": "2026-12-17T00:00:00Z",
+    "seed": 20261218,
+    "events": 4205,
+    "attack_events": 219,
+    "benign_events": 3986,
+    "campaigns": 8,
+    "parse_issues": 2,
+    "files": [
+      {
+        "path": "auth.jsonl",
+        "source": "idp",
+        "lines": 136,
+        "events": 136
+      },
+      {
+        "path": "sshd.log",
+        "source": "sshd",
+        "lines": 295,
+        "events": 294
+      },
+      {
+        "path": "nginx-access.log",
+        "source": "nginx",
+        "lines": 3776,
+        "events": 3775
+      }
+    ]
+  },
+  "rules": {
+    "alerts": 22,
+    "per_rule": {
+      "LS-01": 0,
+      "LS-02": 1,
+      "LS-03": 2,
+      "LS-04": 3,
+      "LS-05": 6,
+      "LS-06": 5,
+      "LS-07": 2,
+      "LS-08": 1,
+      "LS-09": 1,
+      "LS-10": 1
+    },
+    "rule_count": 10,
+    "fired_rules": 9,
+    "event_level": {
+      "tp": 183,
+      "fp": 3,
+      "fn": 36,
+      "tn": 3983,
+      "precision": 0.9839,
+      "recall": 0.8356,
+      "f1": 0.9037
+    },
+    "campaign_level": {
+      "caught": 7,
+      "total": 8
+    },
+    "median_first_alert_seconds": 0
+  },
+  "model": {
+    "features": [
+      "hour_sin",
+      "hour_cos",
+      "off_hours",
+      "ip_fail_5m",
+      "ip_accounts_10m",
+      "user_fail_15m",
+      "user_fail_6h",
+      "ip_new_for_user",
+      "geo_speed_log",
+      "bytes_10m_log",
+      "notfound_ratio_2m",
+      "mfa_fail_10m",
+      "rep_listed",
+      "ip_events_5m",
+      "ua_scripted",
+      "distinct_paths_3m"
+    ],
+    "threshold": 0.34,
+    "runs": 8,
+    "design": "leave one campaign out",
+    "event_level": {
+      "tp": 91,
+      "fp": 39,
+      "fn": 128,
+      "tn": 31849,
+      "precision": 0.7,
+      "recall": 0.4155,
+      "f1": 0.5215
+    },
+    "campaign_level": {
+      "caught": 6,
+      "total": 8
+    },
+    "sweep": [
+      {
+        "threshold": 0.1,
+        "tp": 104,
+        "fp": 685,
+        "fn": 115,
+        "tn": 31203,
+        "precision": 0.1318,
+        "recall": 0.4749,
+        "f1": 0.2063
+      },
+      {
+        "threshold": 0.15,
+        "tp": 100,
+        "fp": 349,
+        "fn": 119,
+        "tn": 31539,
+        "precision": 0.2227,
+        "recall": 0.4566,
+        "f1": 0.2994
+      },
+      {
+        "threshold": 0.2,
+        "tp": 99,
+        "fp": 241,
+        "fn": 120,
+        "tn": 31647,
+        "precision": 0.2912,
+        "recall": 0.4521,
+        "f1": 0.3542
+      },
+      {
+        "threshold": 0.25,
+        "tp": 95,
+        "fp": 107,
+        "fn": 124,
+        "tn": 31781,
+        "precision": 0.4703,
+        "recall": 0.4338,
+        "f1": 0.4513
+      },
+      {
+        "threshold": 0.3,
+        "tp": 93,
+        "fp": 79,
+        "fn": 126,
+        "tn": 31809,
+        "precision": 0.5407,
+        "recall": 0.4247,
+        "f1": 0.4757
+      },
+      {
+        "threshold": 0.34,
+        "tp": 91,
+        "fp": 39,
+        "fn": 128,
+        "tn": 31849,
+        "precision": 0.7,
+        "recall": 0.4155,
+        "f1": 0.5215
+      },
+      {
+        "threshold": 0.4,
+        "tp": 89,
+        "fp": 37,
+        "fn": 130,
+        "tn": 31851,
+        "precision": 0.7063,
+        "recall": 0.4064,
+        "f1": 0.5159
+      },
+      {
+        "threshold": 0.45,
+        "tp": 87,
+        "fp": 33,
+        "fn": 132,
+        "tn": 31855,
+        "precision": 0.725,
+        "recall": 0.3973,
+        "f1": 0.5133
+      },
+      {
+        "threshold": 0.5,
+        "tp": 86,
+        "fp": 32,
+        "fn": 133,
+        "tn": 31856,
+        "precision": 0.7288,
+        "recall": 0.3927,
+        "f1": 0.5104
+      },
+      {
+        "threshold": 0.55,
+        "tp": 85,
+        "fp": 31,
+        "fn": 134,
+        "tn": 31857,
+        "precision": 0.7328,
+        "recall": 0.3881,
+        "f1": 0.5075
+      },
+      {
+        "threshold": 0.6,
+        "tp": 82,
+        "fp": 29,
+        "fn": 137,
+        "tn": 31859,
+        "precision": 0.7387,
+        "recall": 0.3744,
+        "f1": 0.497
+      },
+      {
+        "threshold": 0.65,
+        "tp": 80,
+        "fp": 29,
+        "fn": 139,
+        "tn": 31859,
+        "precision": 0.7339,
+        "recall": 0.3653,
+        "f1": 0.4878
+      },
+      {
+        "threshold": 0.7,
+        "tp": 76,
+        "fp": 28,
+        "fn": 143,
+        "tn": 31860,
+        "precision": 0.7308,
+        "recall": 0.347,
+        "f1": 0.4706
+      },
+      {
+        "threshold": 0.8,
+        "tp": 72,
+        "fp": 24,
+        "fn": 147,
+        "tn": 31864,
+        "precision": 0.75,
+        "recall": 0.3288,
+        "f1": 0.4571
+      },
+      {
+        "threshold": 0.9,
+        "tp": 68,
+        "fp": 17,
+        "fn": 151,
+        "tn": 31871,
+        "precision": 0.8,
+        "recall": 0.3105,
+        "f1": 0.4474
+      }
+    ],
+    "per_run_false_positives": 4.9
+  },
+  "hybrid": {
+    "rule": "rule fires, or the model scores the event at or above its threshold",
+    "event_level": {
+      "tp": 219,
+      "fp": 48,
+      "fn": 0,
+      "tn": 31840,
+      "precision": 0.8202,
+      "recall": 1,
+      "f1": 0.9012
+    },
+    "campaign_level": {
+      "caught": 8,
+      "total": 8
+    }
+  },
+  "campaigns": [
+    {
+      "id": "C1",
+      "name": "SSH password brute force against auth-01",
+      "mitre": [
+        "T1110.001"
+      ],
+      "events": 90,
+      "expected_rules": [
+        "LS-05"
+      ],
+      "rules_fired": [
+        "LS-05"
+      ],
+      "rule_caught": 90,
+      "ml_caught": 12,
+      "hybrid_caught": 90,
+      "first_alert_seconds": 0
+    },
+    {
+      "id": "C2",
+      "name": "Password spray against the identity provider, then one success",
+      "mitre": [
+        "T1110.003",
+        "T1078"
+      ],
+      "events": 20,
+      "expected_rules": [
+        "LS-02",
+        "LS-03"
+      ],
+      "rules_fired": [
+        "LS-02",
+        "LS-03"
+      ],
+      "rule_caught": 11,
+      "ml_caught": 20,
+      "hybrid_caught": 20,
+      "first_alert_seconds": 0
+    },
+    {
+      "id": "C3",
+      "name": "Impossible travel on a single account",
+      "mitre": [
+        "T1078",
+        "T1550"
+      ],
+      "events": 3,
+      "expected_rules": [
+        "LS-04"
+      ],
+      "rules_fired": [
+        "LS-04"
+      ],
+      "rule_caught": 3,
+      "ml_caught": 0,
+      "hybrid_caught": 3,
+      "first_alert_seconds": 0
+    },
+    {
+      "id": "C4",
+      "name": "Web exploitation probes, then a bulk export",
+      "mitre": [
+        "T1190",
+        "T1041"
+      ],
+      "events": 13,
+      "expected_rules": [
+        "LS-06",
+        "LS-08"
+      ],
+      "rules_fired": [
+        "LS-06",
+        "LS-08"
+      ],
+      "rule_caught": 10,
+      "ml_caught": 13,
+      "hybrid_caught": 13,
+      "first_alert_seconds": 0
+    },
+    {
+      "id": "C5",
+      "name": "Path enumeration from an unseen address",
+      "mitre": [
+        "T1046",
+        "T1595"
+      ],
+      "events": 60,
+      "expected_rules": [
+        "LS-07"
+      ],
+      "rules_fired": [
+        "LS-07"
+      ],
+      "rule_caught": 60,
+      "ml_caught": 14,
+      "hybrid_caught": 60,
+      "first_alert_seconds": 0
+    },
+    {
+      "id": "C6",
+      "name": "MFA fatigue, then an approved push",
+      "mitre": [
+        "T1621",
+        "T1078"
+      ],
+      "events": 8,
+      "expected_rules": [
+        "LS-10"
+      ],
+      "rules_fired": [
+        "LS-03",
+        "LS-10"
+      ],
+      "rule_caught": 8,
+      "ml_caught": 8,
+      "hybrid_caught": 8,
+      "first_alert_seconds": 0
+    },
+    {
+      "id": "C7",
+      "name": "Role grant at 02:38 from a finance account",
+      "mitre": [
+        "T1098"
+      ],
+      "events": 1,
+      "expected_rules": [
+        "LS-09"
+      ],
+      "rules_fired": [
+        "LS-09"
+      ],
+      "rule_caught": 1,
+      "ml_caught": 0,
+      "hybrid_caught": 1,
+      "first_alert_seconds": 0
+    },
+    {
+      "id": "C8",
+      "name": "Low-and-slow guessing from five rotating addresses",
+      "mitre": [
+        "T1110.001"
+      ],
+      "events": 24,
+      "expected_rules": [],
+      "rules_fired": [],
+      "rule_caught": 0,
+      "ml_caught": 24,
+      "hybrid_caught": 24,
+      "first_alert_seconds": null
+    }
+  ],
+  "rules_table": [
+    {
+      "id": "LS-01",
+      "name": "Repeated sign-in failures for one account",
+      "severity": "high",
+      "mitre": [
+        "T1110.001"
+      ],
+      "window": "10 min",
+      "source": "IdP",
+      "logic": "8 or more failed sign-ins for the same account from the same address inside 10 minutes.",
+      "fired": 0
+    },
+    {
+      "id": "LS-02",
+      "name": "Password spray across accounts",
+      "severity": "high",
+      "mitre": [
+        "T1110.003"
+      ],
+      "window": "10 min",
+      "source": "IdP",
+      "logic": "6 or more distinct accounts failing from a single address inside 10 minutes.",
+      "fired": 1
+    },
+    {
+      "id": "LS-03",
+      "name": "Sign-in succeeds after a failure burst",
+      "severity": "critical",
+      "mitre": [
+        "T1078"
+      ],
+      "window": "15 min",
+      "source": "IdP",
+      "logic": "A success for an account that failed 4 or more times from the same address in the previous 15 minutes.",
+      "fired": 2
+    },
+    {
+      "id": "LS-04",
+      "name": "Impossible travel",
+      "severity": "high",
+      "mitre": [
+        "T1078"
+      ],
+      "window": "per session pair",
+      "source": "IdP",
+      "logic": "Consecutive successes for one account more than 500 km apart that imply over 900 km/h.",
+      "fired": 3
+    },
+    {
+      "id": "LS-05",
+      "name": "SSH password brute force",
+      "severity": "high",
+      "mitre": [
+        "T1110.001"
+      ],
+      "window": "5 min",
+      "source": "sshd",
+      "logic": "15 or more failed SSH authentications from one address inside 5 minutes.",
+      "fired": 6
+    },
+    {
+      "id": "LS-06",
+      "name": "Injection payload in a request",
+      "severity": "high",
+      "mitre": [
+        "T1190"
+      ],
+      "window": "per request",
+      "source": "nginx",
+      "logic": "A query or path matching a SQL injection, script injection or traversal pattern.",
+      "fired": 5
+    },
+    {
+      "id": "LS-07",
+      "name": "Path enumeration",
+      "severity": "medium",
+      "mitre": [
+        "T1595.002"
+      ],
+      "window": "3 min",
+      "source": "nginx",
+      "logic": "30 or more requests from one address inside 3 minutes where at least 70% are 404 or 403.",
+      "fired": 2
+    },
+    {
+      "id": "LS-08",
+      "name": "Bulk download to one address",
+      "severity": "high",
+      "mitre": [
+        "T1041"
+      ],
+      "window": "10 min",
+      "source": "nginx",
+      "logic": "12 MB or more served to a single address inside 10 minutes.",
+      "fired": 1
+    },
+    {
+      "id": "LS-09",
+      "name": "Privilege change outside working hours",
+      "severity": "medium",
+      "mitre": [
+        "T1098"
+      ],
+      "window": "per event",
+      "source": "IdP",
+      "logic": "A successful role change between 22:00 and 06:00 UTC.",
+      "fired": 1
+    },
+    {
+      "id": "LS-10",
+      "name": "MFA push fatigue",
+      "severity": "medium",
+      "mitre": [
+        "T1621"
+      ],
+      "window": "10 min",
+      "source": "IdP",
+      "logic": "5 or more failed MFA challenges for one account inside 10 minutes.",
+      "fired": 1
+    }
+  ],
+  "limits": [
+    "The corpus was written by the same person who wrote the rules. That is the main threat to these numbers: the attacks are shaped like the rules that look for them.",
+    "The event count is small: 4205 events, 219 of them planted attack traffic. A single campaign moves the percentages by several points.",
+    "The model row is pooled over 8 leave-one-out runs, so the same benign event is counted once per run. It is not comparable to the rule row event for event.",
+    "The attackers in the corpus mostly used scripted clients, and the model leans on that. A real adversary sending a normal browser user agent would cost it recall it cannot recover.",
+    "Two addresses the rules never saw coming were left unlisted in the reputation snapshot on purpose, and one benign session came from a listed proxy exit. Reputation is a hint here, not a verdict."
+  ]
+}

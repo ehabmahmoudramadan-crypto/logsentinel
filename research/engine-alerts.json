@@ -1,0 +1,150 @@
+{
+  "generated_by": "research/evaluate.ts",
+  "note": "The browser engine run, kept so the Python port in backend/app/rules.py can be checked against it.",
+  "alerts": [
+    {
+      "id": "LS-09-001",
+      "rule": "LS-09",
+      "entity": "j.pryce",
+      "events": 1
+    },
+    {
+      "id": "LS-05-001",
+      "rule": "LS-05",
+      "entity": "203.0.113.44",
+      "events": 15
+    },
+    {
+      "id": "LS-05-002",
+      "rule": "LS-05",
+      "entity": "203.0.113.44",
+      "events": 15
+    },
+    {
+      "id": "LS-05-003",
+      "rule": "LS-05",
+      "entity": "203.0.113.44",
+      "events": 15
+    },
+    {
+      "id": "LS-05-004",
+      "rule": "LS-05",
+      "entity": "203.0.113.44",
+      "events": 15
+    },
+    {
+      "id": "LS-05-005",
+      "rule": "LS-05",
+      "entity": "203.0.113.44",
+      "events": 15
+    },
+    {
+      "id": "LS-05-006",
+      "rule": "LS-05",
+      "entity": "203.0.113.44",
+      "events": 15
+    },
+    {
+      "id": "LS-02-001",
+      "rule": "LS-02",
+      "entity": "203.0.113.61",
+      "events": 6
+    },
+    {
+      "id": "LS-03-001",
+      "rule": "LS-03",
+      "entity": "m.alvarez",
+      "events": 6
+    },
+    {
+      "id": "LS-04-003",
+      "rule": "LS-04",
+      "entity": "t.nakamura",
+      "events": 2
+    },
+    {
+      "id": "LS-04-001",
+      "rule": "LS-04",
+      "entity": "d.lindqvist",
+      "events": 2
+    },
+    {
+      "id": "LS-04-002",
+      "rule": "LS-04",
+      "entity": "d.lindqvist",
+      "events": 2
+    },
+    {
+      "id": "LS-06-001",
+      "rule": "LS-06",
+      "entity": "203.0.113.77",
+      "events": 1
+    },
+    {
+      "id": "LS-08-001",
+      "rule": "LS-08",
+      "entity": "203.0.113.77",
+      "events": 10
+    },
+    {
+      "id": "LS-06-002",
+      "rule": "LS-06",
+      "entity": "203.0.113.77",
+      "events": 1
+    },
+    {
+      "id": "LS-06-003",
+      "rule": "LS-06",
+      "entity": "203.0.113.77",
+      "events": 1
+    },
+    {
+      "id": "LS-06-004",
+      "rule": "LS-06",
+      "entity": "203.0.113.77",
+      "events": 1
+    },
+    {
+      "id": "LS-06-005",
+      "rule": "LS-06",
+      "entity": "203.0.113.77",
+      "events": 1
+    },
+    {
+      "id": "LS-07-001",
+      "rule": "LS-07",
+      "entity": "198.51.100.140",
+      "events": 30
+    },
+    {
+      "id": "LS-07-002",
+      "rule": "LS-07",
+      "entity": "198.51.100.140",
+      "events": 30
+    },
+    {
+      "id": "LS-03-002",
+      "rule": "LS-03",
+      "entity": "k.mbeki",
+      "events": 8
+    },
+    {
+      "id": "LS-10-001",
+      "rule": "LS-10",
+      "entity": "k.mbeki",
+      "events": 5
+    }
+  ],
+  "counts": {
+    "LS-01": 0,
+    "LS-02": 1,
+    "LS-03": 2,
+    "LS-04": 3,
+    "LS-05": 6,
+    "LS-06": 5,
+    "LS-07": 2,
+    "LS-08": 1,
+    "LS-09": 1,
+    "LS-10": 1
+  }
+}
