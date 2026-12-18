@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+!public/corpus/*.log
+__pycache__/
+.pytest_cache/
+.venv/
+screenshots/

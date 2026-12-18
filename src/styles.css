@@ -1,0 +1,20 @@
+:root {
+  color-scheme: dark;
+  --ink: #0a0d0f;
+  --panel: #101518;
+  --hair: #1e262b;
+  --text: #d8e0dc;
+  --muted: #7e8c8a;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--text);
+  font: 14px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.boot { padding: 64px; }
+.eyebrow { font: 11px/1 ui-monospace, monospace; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
