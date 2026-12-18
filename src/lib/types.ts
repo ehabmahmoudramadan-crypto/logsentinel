@@ -85,3 +85,32 @@ export interface Incident {
   mitre: string[];
   narrative: string;
 }
+
+/** The labels the generator wrote, used only for evaluation and for the honesty strip. */
+export interface GroundTruth {
+  generated_by: string;
+  seed: number;
+  written_before_detection: boolean;
+  note: string;
+  campaigns: {
+    id: string;
+    name: string;
+    mitre: string[];
+    expected_rules: string[];
+    ip: string;
+    event_count: number;
+  }[];
+  labels_by_campaign: Record<string, string[]>;
+  attack_event_ids: string[];
+}
+
+export interface CorpusManifest {
+  tenant: string;
+  generated_by: string;
+  seed: number;
+  day_start: string;
+  day_end: string;
+  timezone: string;
+  files: { path: string; source: SourceKind; format: string; events: number; description: string }[];
+  expected_parse_errors: number;
+}
