@@ -175,7 +175,14 @@ def build():
     usernames = list(people)
 
     # ---------- background: identity provider ----------
+    # Three people are travelling on this day and get their sign-ins written by
+    # hand further down, so the background loop leaves them alone. Without that,
+    # the corpus would claim the same person was in Berlin and Dubai minutes
+    # apart, and the impossible-travel rule would be right to fire.
+    travelling = {"n.haddad", "o.farouk", "s.haugen"}
     for user in usernames:
+        if user in travelling:
+            continue
         p = people[user]
         ua = UAS[rng.choice(list(UAS))]
         work_from_home = p["remote"] and rng.random() < 0.55
@@ -256,9 +263,10 @@ def build():
     b.auth(ts=DAY_START + timedelta(hours=5, minutes=10), event="login", result="success", user="s.haugen",
            ip="192.0.2.10", geo=geo_of("Berlin"), ua=UAS["edge"], mfa="passkey", service="sso",
            session="%08x" % rng.getrandbits(32))
-    b.auth(ts=DAY_START + timedelta(hours=13, minutes=40), event="login", result="success", user="s.haugen",
-           ip="198.51.100.77", geo=geo_of("Cairo"), ua=UAS["edge"], mfa="passkey", service="sso",
-           session="%08x" % rng.getrandbits(32))
+    for hour, minute in ((13, 40), (15, 5), (17, 20)):
+        b.auth(ts=DAY_START + timedelta(hours=hour, minutes=minute), event="login", result="success",
+               user="s.haugen", ip="198.51.100.77", geo=geo_of("Cairo"), ua=UAS["edge"], mfa="passkey",
+               service="sso", session="%08x" % rng.getrandbits(32))
 
     # ---------- background: web tier ----------
     paths, weights = zip(*WEB_PATHS)

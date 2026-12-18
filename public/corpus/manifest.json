@@ -10,14 +10,14 @@
       "path": "auth.jsonl",
       "source": "idp",
       "format": "jsonl",
-      "events": 149,
+      "events": 136,
       "description": "Identity provider: sign-ins, MFA challenges and role changes."
     },
     {
       "path": "sshd.log",
       "source": "sshd",
       "format": "syslog",
-      "events": 301,
+      "events": 295,
       "description": "Four Linux hosts: sshd authentication lines."
     },
     {
