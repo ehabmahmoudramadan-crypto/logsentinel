@@ -10,3 +10,7 @@ screenshots/
 tsconfig.tsbuildinfo
 public/model.json
 public/research.json
+
+__pycache__/
+*.pyc
+backend/.pytest_cache/
