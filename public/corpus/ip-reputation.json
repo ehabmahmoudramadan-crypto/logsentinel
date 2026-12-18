@@ -1,0 +1,142 @@
+{
+  "synthetic": true,
+  "note": "Fabricated reputation data written by research/generate_corpus.py. Every address is in a documentation range (RFC 5737) and no lookup was made. The backend has a real provider adapter for a public feed; this file is the demo's stand-in, and the console labels it as such.",
+  "addresses": {
+    "192.0.2.10": {
+      "org": "Ashgrove Logistics (HQ NAT)",
+      "asn": "AS64500",
+      "country": "DE",
+      "listed": false,
+      "categories": []
+    },
+    "192.0.2.5": {
+      "org": "Ashgrove monitoring",
+      "asn": "AS64500",
+      "country": "DE",
+      "listed": false,
+      "categories": []
+    },
+    "192.0.2.31": {
+      "org": "Ashgrove VPN pool",
+      "asn": "AS64500",
+      "country": "DE",
+      "listed": false,
+      "categories": []
+    },
+    "203.0.113.44": {
+      "org": "Cherry VPS",
+      "asn": "AS64511",
+      "country": "NL",
+      "listed": true,
+      "categories": [
+        "ssh-bruteforce"
+      ]
+    },
+    "203.0.113.61": {
+      "org": "Iliad Hosting",
+      "asn": "AS64512",
+      "country": "BG",
+      "listed": true,
+      "categories": [
+        "credential-stuffing"
+      ]
+    },
+    "203.0.113.77": {
+      "org": "Serverius",
+      "asn": "AS64513",
+      "country": "RU",
+      "listed": true,
+      "categories": [
+        "web-attack"
+      ]
+    },
+    "203.0.113.91": {
+      "org": "M247",
+      "asn": "AS64514",
+      "country": "NL",
+      "listed": true,
+      "categories": [
+        "mfa-fatigue"
+      ]
+    },
+    "203.0.113.120": {
+      "org": "Residential proxy pool",
+      "asn": "AS64515",
+      "country": "RO",
+      "listed": false,
+      "categories": []
+    },
+    "203.0.113.121": {
+      "org": "Residential proxy pool",
+      "asn": "AS64515",
+      "country": "RO",
+      "listed": false,
+      "categories": []
+    },
+    "203.0.113.122": {
+      "org": "Residential proxy pool",
+      "asn": "AS64515",
+      "country": "RO",
+      "listed": false,
+      "categories": []
+    },
+    "203.0.113.123": {
+      "org": "Residential proxy pool",
+      "asn": "AS64515",
+      "country": "RO",
+      "listed": false,
+      "categories": []
+    },
+    "203.0.113.124": {
+      "org": "Residential proxy pool",
+      "asn": "AS64515",
+      "country": "RO",
+      "listed": false,
+      "categories": []
+    },
+    "198.51.100.140": {
+      "org": "Greenhost",
+      "asn": "AS64516",
+      "country": "NL",
+      "listed": false,
+      "categories": []
+    },
+    "198.51.100.203": {
+      "org": "Tor exit relay",
+      "asn": "AS64517",
+      "country": "NL",
+      "listed": true,
+      "categories": [
+        "anonymiser"
+      ]
+    },
+    "198.51.100.19": {
+      "org": "BT Consumer",
+      "asn": "AS64518",
+      "country": "GB",
+      "listed": false,
+      "categories": []
+    },
+    "198.51.100.34": {
+      "org": "Elisa",
+      "asn": "AS64519",
+      "country": "FI",
+      "listed": false,
+      "categories": []
+    },
+    "198.51.100.168": {
+      "org": "MTN Nigeria",
+      "asn": "AS64520",
+      "country": "NG",
+      "listed": false,
+      "categories": []
+    },
+    "198.51.100.77": {
+      "org": "Telecom Egypt",
+      "asn": "AS64521",
+      "country": "EG",
+      "listed": false,
+      "categories": []
+    }
+  }
+}

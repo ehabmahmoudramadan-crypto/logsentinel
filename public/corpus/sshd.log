@@ -1,0 +1,301 @@
+Dec 17 00:15:11 auth-01 sshd[3044]: Invalid user pi from 203.0.113.151 port 35136
+Dec 17 00:19:26 auth-01 sshd[5452]: Invalid user admin from 203.0.113.153 port 60854
+Dec 17 00:22:48 auth-01 sshd[5175]: Failed password for invalid user pi from 203.0.113.147 port 64282 ssh2
+Dec 17 00:26:10 auth-01 sshd[7066]: Failed password for invalid user admin from 203.0.113.153 port 48041 ssh2
+Dec 17 00:41:34 auth-01 sshd[5785]: Failed password for invalid user git from 198.51.100.219 port 40498 ssh2
+Dec 17 00:45:20 auth-01 sshd[1575]: Failed password for invalid user postgres from 203.0.113.168 port 33772 ssh2
+Dec 17 00:53:20 auth-01 sshd[5758]: Failed password for invalid user git from 203.0.113.140 port 54889 ssh2
+Dec 17 01:08:51 auth-01 sshd[943]: Connection closed by authenticating user ftpuser 198.51.100.227 port 40727 [preauth]
+Dec 17 01:16:17 auth-01 sshd[5973]: Failed password for invalid user admin from 203.0.113.149 port 56247 ssh2
+Dec 17 01:16:47 auth-01 sshd[8043]: Invalid user root from 203.0.113.173 port 34434
+Dec 17 01:42:50 auth-01 sshd[6684]: Failed password for invalid user oracle from 198.51.100.203 port 59339 ssh2
+Dec 17 01:50:57 auth-01 sshd[5948]: Failed password for invalid user git from 198.51.100.224 port 34930 ssh2
+Dec 17 01:53:20 auth-01 sshd[4817]: Failed password for invalid user admin from 203.0.113.162 port 43222 ssh2
+Dec 17 01:54:20 auth-01 sshd[8051]: Failed password for invalid user git from 203.0.113.160 port 44340 ssh2
+Dec 17 01:57:48 auth-01 sshd[1941]: Connection closed by authenticating user admin 198.51.100.204 port 56449 [preauth]
+Dec 17 01:58:18 auth-01 sshd[7535]: Failed password for invalid user admin from 203.0.113.173 port 57138 ssh2
+Dec 17 02:05:27 auth-01 sshd[8469]: Failed password for invalid user ftpuser from 198.51.100.221 port 41589 ssh2
+Dec 17 02:06:27 auth-01 sshd[2098]: Invalid user root from 203.0.113.157 port 45973
+Dec 17 02:10:25 auth-01 sshd[8333]: Failed password for invalid user git from 203.0.113.149 port 62711 ssh2
+Dec 17 02:11:30 auth-01 sshd[3985]: Invalid user pi from 198.51.100.224 port 33331
+Dec 17 02:19:12 auth-01 sshd[8846]: Failed password for invalid user admin from 203.0.113.168 port 63350 ssh2
+Dec 17 02:26:15 auth-01 sshd[5358]: Failed password for invalid user root from 203.0.113.172 port 52207 ssh2
+Dec 17 02:28:43 auth-01 sshd[1602]: Invalid user root from 203.0.113.142 port 53669
+Dec 17 02:29:05 auth-01 sshd[4079]: Failed password for invalid user test from 198.51.100.202 port 58815 ssh2
+Dec 17 02:30:02 auth-01 sshd[4837]: Invalid user git from 198.51.100.221 port 42193
+Dec 17 02:42:54 auth-01 sshd[3513]: Failed password for invalid user oracle from 203.0.113.148 port 51066 ssh2
+Dec 17 02:42:55 auth-01 sshd[6597]: Failed password for invalid user ftpuser from 198.51.100.213 port 33123 ssh2
+Dec 17 02:49:58 auth-01 sshd[8359]: Invalid user postgres from 203.0.113.163 port 57407
+Dec 17 03:00:32 auth-01 sshd[8110]: Failed password for invalid user ftpuser from 203.0.113.148 port 45775 ssh2
+Dec 17 03:02:42 auth-01 sshd[2764]: Invalid user ubuntu from 198.51.100.205 port 42549
+Dec 17 03:12:04 auth-01 sshd[24000]: Failed password for invalid user root from 203.0.113.44 port 51000 ssh2
+Dec 17 03:12:22 auth-01 sshd[24001]: Failed password for invalid user admin from 203.0.113.44 port 51001 ssh2
+Dec 17 03:12:39 auth-01 sshd[24002]: Failed password for invalid user oracle from 203.0.113.44 port 51002 ssh2
+Dec 17 03:12:50 auth-01 sshd[24003]: Failed password for invalid user deploy from 203.0.113.44 port 51003 ssh2
+Dec 17 03:12:54 auth-01 sshd[24004]: Failed password for invalid user test from 203.0.113.44 port 51004 ssh2
+Dec 17 03:13:09 auth-01 sshd[24005]: Failed password for invalid user ubuntu from 203.0.113.44 port 51005 ssh2
+Dec 17 03:13:30 auth-01 sshd[24006]: Failed password for invalid user root from 203.0.113.44 port 51006 ssh2
+Dec 17 03:13:38 auth-01 sshd[24007]: Failed password for invalid user admin from 203.0.113.44 port 51007 ssh2
+Dec 17 03:13:49 auth-01 sshd[24008]: Failed password for invalid user oracle from 203.0.113.44 port 51008 ssh2
+Dec 17 03:13:58 auth-01 sshd[24009]: Failed password for invalid user deploy from 203.0.113.44 port 51009 ssh2
+Dec 17 03:14:02 auth-01 sshd[24010]: Failed password for invalid user test from 203.0.113.44 port 51010 ssh2
+Dec 17 03:14:18 auth-01 sshd[24011]: Failed password for invalid user ubuntu from 203.0.113.44 port 51011 ssh2
+Dec 17 03:14:30 auth-01 sshd[24012]: Failed password for invalid user root from 203.0.113.44 port 51012 ssh2
+Dec 17 03:14:42 auth-01 sshd[24013]: Failed password for invalid user admin from 203.0.113.44 port 51013 ssh2
+Dec 17 03:14:55 auth-01 sshd[24014]: Failed password for invalid user oracle from 203.0.113.44 port 51014 ssh2
+Dec 17 03:15:05 auth-01 sshd[24015]: Failed password for invalid user deploy from 203.0.113.44 port 51015 ssh2
+Dec 17 03:15:23 auth-01 sshd[24016]: Failed password for invalid user test from 203.0.113.44 port 51016 ssh2
+Dec 17 03:15:27 auth-01 sshd[6702]: Connection closed by authenticating user git 198.51.100.223 port 42406 [preauth]
+Dec 17 03:15:37 auth-01 sshd[24017]: Failed password for invalid user ubuntu from 203.0.113.44 port 51017 ssh2
+Dec 17 03:15:42 auth-01 sshd[24018]: Failed password for invalid user root from 203.0.113.44 port 51018 ssh2
+Dec 17 03:15:58 auth-01 sshd[24019]: Failed password for invalid user admin from 203.0.113.44 port 51019 ssh2
+Dec 17 03:16:11 auth-01 sshd[24020]: Failed password for invalid user oracle from 203.0.113.44 port 51020 ssh2
+Dec 17 03:16:28 auth-01 sshd[24021]: Failed password for invalid user deploy from 203.0.113.44 port 51021 ssh2
+Dec 17 03:16:45 auth-01 sshd[24022]: Failed password for invalid user test from 203.0.113.44 port 51022 ssh2
+Dec 17 03:17:00 auth-01 sshd[24023]: Failed password for invalid user ubuntu from 203.0.113.44 port 51023 ssh2
+Dec 17 03:17:12 auth-01 sshd[24024]: Failed password for invalid user root from 203.0.113.44 port 51024 ssh2
+Dec 17 03:17:17 auth-01 sshd[24025]: Failed password for invalid user admin from 203.0.113.44 port 51025 ssh2
+Dec 17 03:17:22 auth-01 sshd[7056]: Failed password for invalid user admin from 198.51.100.216 port 52013 ssh2
+Dec 17 03:17:27 auth-01 sshd[24026]: Failed password for invalid user oracle from 203.0.113.44 port 51026 ssh2
+Dec 17 03:17:32 auth-01 sshd[24027]: Failed password for invalid user deploy from 203.0.113.44 port 51027 ssh2
+Dec 17 03:17:47 auth-01 sshd[24028]: Failed password for invalid user test from 203.0.113.44 port 51028 ssh2
+Dec 17 03:18:07 auth-01 sshd[24029]: Failed password for invalid user ubuntu from 203.0.113.44 port 51029 ssh2
+Dec 17 03:18:23 auth-01 sshd[24030]: Failed password for invalid user root from 203.0.113.44 port 51030 ssh2
+Dec 17 03:18:35 auth-01 sshd[24031]: Failed password for invalid user admin from 203.0.113.44 port 51031 ssh2
+Dec 17 03:18:53 auth-01 sshd[24032]: Failed password for invalid user oracle from 203.0.113.44 port 51032 ssh2
+Dec 17 03:19:11 auth-01 sshd[24033]: Failed password for invalid user deploy from 203.0.113.44 port 51033 ssh2
+Dec 17 03:19:26 auth-01 sshd[24034]: Failed password for invalid user test from 203.0.113.44 port 51034 ssh2
+Dec 17 03:19:44 auth-01 sshd[24035]: Failed password for invalid user ubuntu from 203.0.113.44 port 51035 ssh2
+Dec 17 03:20:03 auth-01 sshd[24036]: Failed password for invalid user root from 203.0.113.44 port 51036 ssh2
+Dec 17 03:20:22 auth-01 sshd[24037]: Failed password for invalid user admin from 203.0.113.44 port 51037 ssh2
+Dec 17 03:20:38 auth-01 sshd[24038]: Failed password for invalid user oracle from 203.0.113.44 port 51038 ssh2
+Dec 17 03:20:55 auth-01 sshd[24039]: Failed password for invalid user deploy from 203.0.113.44 port 51039 ssh2
+Dec 17 03:21:05 auth-01 sshd[24040]: Failed password for invalid user test from 203.0.113.44 port 51040 ssh2
+Dec 17 03:21:12 auth-01 sshd[24041]: Failed password for invalid user ubuntu from 203.0.113.44 port 51041 ssh2
+Dec 17 03:21:20 auth-01 sshd[24042]: Failed password for invalid user root from 203.0.113.44 port 51042 ssh2
+Dec 17 03:21:36 auth-01 sshd[24043]: Failed password for invalid user admin from 203.0.113.44 port 51043 ssh2
+Dec 17 03:21:44 auth-01 sshd[24044]: Failed password for invalid user oracle from 203.0.113.44 port 51044 ssh2
+Dec 17 03:22:01 auth-01 sshd[24045]: Failed password for invalid user deploy from 203.0.113.44 port 51045 ssh2
+Dec 17 03:22:07 auth-01 sshd[24046]: Failed password for invalid user test from 203.0.113.44 port 51046 ssh2
+Dec 17 03:22:15 auth-01 sshd[24047]: Failed password for invalid user ubuntu from 203.0.113.44 port 51047 ssh2
+Dec 17 03:22:22 auth-01 sshd[24048]: Failed password for invalid user root from 203.0.113.44 port 51048 ssh2
+Dec 17 03:22:34 auth-01 sshd[24049]: Failed password for invalid user admin from 203.0.113.44 port 51049 ssh2
+Dec 17 03:22:47 auth-01 sshd[24050]: Failed password for invalid user oracle from 203.0.113.44 port 51050 ssh2
+Dec 17 03:22:55 auth-01 sshd[24051]: Failed password for invalid user deploy from 203.0.113.44 port 51051 ssh2
+Dec 17 03:23:01 auth-01 sshd[24052]: Failed password for invalid user test from 203.0.113.44 port 51052 ssh2
+Dec 17 03:23:05 auth-01 sshd[24053]: Failed password for invalid user ubuntu from 203.0.113.44 port 51053 ssh2
+Dec 17 03:23:21 auth-01 sshd[24054]: Failed password for invalid user root from 203.0.113.44 port 51054 ssh2
+Dec 17 03:23:34 auth-01 sshd[24055]: Failed password for invalid user admin from 203.0.113.44 port 51055 ssh2
+Dec 17 03:23:43 auth-01 sshd[24056]: Failed password for invalid user oracle from 203.0.113.44 port 51056 ssh2
+Dec 17 03:23:48 auth-01 sshd[24057]: Failed password for invalid user deploy from 203.0.113.44 port 51057 ssh2
+Dec 17 03:24:09 auth-01 sshd[24058]: Failed password for invalid user test from 203.0.113.44 port 51058 ssh2
+Dec 17 03:24:24 auth-01 sshd[24059]: Failed password for invalid user ubuntu from 203.0.113.44 port 51059 ssh2
+Dec 17 03:24:41 auth-01 sshd[24060]: Failed password for invalid user root from 203.0.113.44 port 51060 ssh2
+Dec 17 03:24:45 auth-01 sshd[24061]: Failed password for invalid user admin from 203.0.113.44 port 51061 ssh2
+Dec 17 03:24:52 auth-01 sshd[24062]: Failed password for invalid user oracle from 203.0.113.44 port 51062 ssh2
+Dec 17 03:25:04 auth-01 sshd[24063]: Failed password for invalid user deploy from 203.0.113.44 port 51063 ssh2
+Dec 17 03:25:08 auth-01 sshd[24064]: Failed password for invalid user test from 203.0.113.44 port 51064 ssh2
+Dec 17 03:25:15 auth-01 sshd[24065]: Failed password for invalid user ubuntu from 203.0.113.44 port 51065 ssh2
+Dec 17 03:25:23 auth-01 sshd[24066]: Failed password for invalid user root from 203.0.113.44 port 51066 ssh2
+Dec 17 03:25:42 auth-01 sshd[24067]: Failed password for invalid user admin from 203.0.113.44 port 51067 ssh2
+Dec 17 03:25:56 auth-01 sshd[24068]: Failed password for invalid user oracle from 203.0.113.44 port 51068 ssh2
+Dec 17 03:26:17 auth-01 sshd[24069]: Failed password for invalid user deploy from 203.0.113.44 port 51069 ssh2
+Dec 17 03:26:31 auth-01 sshd[24070]: Failed password for invalid user test from 203.0.113.44 port 51070 ssh2
+Dec 17 03:26:40 auth-01 sshd[24071]: Failed password for invalid user ubuntu from 203.0.113.44 port 51071 ssh2
+Dec 17 03:26:47 auth-01 sshd[24072]: Failed password for invalid user root from 203.0.113.44 port 51072 ssh2
+Dec 17 03:26:57 auth-01 sshd[24073]: Failed password for invalid user admin from 203.0.113.44 port 51073 ssh2
+Dec 17 03:27:03 auth-01 sshd[24074]: Failed password for invalid user oracle from 203.0.113.44 port 51074 ssh2
+Dec 17 03:27:19 auth-01 sshd[24075]: Failed password for invalid user deploy from 203.0.113.44 port 51075 ssh2
+Dec 17 03:27:33 auth-01 sshd[24076]: Failed password for invalid user test from 203.0.113.44 port 51076 ssh2
+Dec 17 03:27:43 auth-01 sshd[24077]: Failed password for invalid user ubuntu from 203.0.113.44 port 51077 ssh2
+Dec 17 03:27:57 auth-01 sshd[24078]: Failed password for invalid user root from 203.0.113.44 port 51078 ssh2
+Dec 17 03:28:04 auth-01 sshd[24079]: Failed password for invalid user admin from 203.0.113.44 port 51079 ssh2
+Dec 17 03:28:23 auth-01 sshd[24080]: Failed password for invalid user oracle from 203.0.113.44 port 51080 ssh2
+Dec 17 03:28:43 auth-01 sshd[24081]: Failed password for invalid user deploy from 203.0.113.44 port 51081 ssh2
+Dec 17 03:29:04 auth-01 sshd[24082]: Failed password for invalid user test from 203.0.113.44 port 51082 ssh2
+Dec 17 03:29:20 auth-01 sshd[24083]: Failed password for invalid user ubuntu from 203.0.113.44 port 51083 ssh2
+Dec 17 03:29:25 auth-01 sshd[24084]: Failed password for invalid user root from 203.0.113.44 port 51084 ssh2
+Dec 17 03:29:43 auth-01 sshd[24085]: Failed password for invalid user admin from 203.0.113.44 port 51085 ssh2
+Dec 17 03:29:55 auth-01 sshd[24086]: Failed password for invalid user oracle from 203.0.113.44 port 51086 ssh2
+Dec 17 03:30:07 auth-01 sshd[24087]: Failed password for invalid user deploy from 203.0.113.44 port 51087 ssh2
+Dec 17 03:30:14 auth-01 sshd[24088]: Failed password for invalid user test from 203.0.113.44 port 51088 ssh2
+Dec 17 03:30:35 auth-01 sshd[24089]: Failed password for invalid user ubuntu from 203.0.113.44 port 51089 ssh2
+Dec 17 03:41:39 auth-01 sshd[1466]: Invalid user ubuntu from 198.51.100.225 port 56967
+Dec 17 03:43:57 auth-01 sshd[2119]: Invalid user ubuntu from 198.51.100.226 port 53068
+Dec 17 03:53:49 auth-01 sshd[2619]: Failed password for invalid user root from 198.51.100.210 port 57923 ssh2
+Dec 17 04:00:57 auth-01 sshd[7083]: Failed password for invalid user pi from 203.0.113.144 port 52005 ssh2
+Dec 17 04:05:07 auth-01 sshd[7471]: Failed password for invalid user ftpuser from 203.0.113.142 port 38422 ssh2
+Dec 17 04:12:13 auth-01 sshd[2467]: Invalid user git from 198.51.100.227 port 46315
+Dec 17 04:22:16 auth-01 sshd[3478]: Failed password for invalid user www from 198.51.100.229 port 35273 ssh2
+Dec 17 04:27:00 auth-01 sshd[3875]: Invalid user pi from 203.0.113.166 port 41500
+Dec 17 04:47:48 auth-01 sshd[5807]: Invalid user git from 198.51.100.209 port 56418
+Dec 17 04:57:29 web-02 sshd[1035]: Disconnected from invalid user test 203.0.113.160 port 56073 [preauth]
+Dec 17 04:59:32 auth-01 sshd[2743]: Failed password for invalid user pi from 198.51.100.214 port 53496 ssh2
+Dec 17 05:00:17 auth-01 sshd[2296]: Failed password for invalid user root from 203.0.113.154 port 56976 ssh2
+Dec 17 05:08:55 auth-01 sshd[5419]: Failed password for invalid user pi from 198.51.100.200 port 43224 ssh2
+Dec 17 05:45:30 auth-01 sshd[6067]: Failed password for invalid user www from 198.51.100.201 port 34194 ssh2
+Dec 17 06:03:27 auth-01 sshd[1139]: Failed password for invalid user oracle from 203.0.113.158 port 40130 ssh2
+Dec 17 06:04:39 auth-01 sshd[4871]: Failed password for invalid user postgres from 198.51.100.222 port 48233 ssh2
+Dec 17 06:05:50 auth-01 sshd[7661]: Invalid user oracle from 203.0.113.175 port 36371
+Dec 17 06:07:04 web-02 sshd[1204]: Disconnected from invalid user ubuntu 203.0.113.143 port 49111 [preauth]
+Dec 17 06:28:26 auth-01 sshd[5607]: Invalid user test from 203.0.113.163 port 48791
+Dec 17 06:32:54 auth-01 sshd[5729]: Failed password for invalid user oracle from 198.51.100.215 port 60490 ssh2
+Dec 17 06:32:59 auth-01 sshd[8257]: Failed password for invalid user admin from 198.51.100.230 port 54107 ssh2
+Dec 17 06:36:00 auth-01 sshd[9000]: Connection closed by authenticating user test 198.51.100.221 port 49065 [preauth]
+Dec 17 06:47:59 auth-01 sshd[2595]: Failed password for invalid user www from 198.51.100.205 port 58657 ssh2
+Dec 17 07:04:24 auth-01 sshd[2615]: Failed password for invalid user pi from 198.51.100.219 port 43192 ssh2
+Dec 17 07:14:01 auth-01 sshd[3552]: Invalid user ubuntu from 198.51.100.213 port 54073
+Dec 17 07:19:16 db-01 sshd[4485]: Accepted publickey for t.keller from 192.0.2.10 port 55360 ssh2: ED25519 SHA256:UDkKh2LCk0fKuu0AbPUVo80JqUCx2hV8KnJNf6bT6Ic
+Dec 17 07:19:17 db-01 sshd[4485]: pam_unix(sshd:session): session opened for user t.keller by (uid=0)
+Dec 17 07:19:20 auth-01 sshd[7029]: Invalid user postgres from 198.51.100.227 port 43658
+Dec 17 07:21:06 auth-01 sshd[3315]: Failed password for invalid user www from 203.0.113.163 port 61882 ssh2
+Dec 17 07:21:32 auth-01 sshd[1311]: Failed password for invalid user www from 203.0.113.145 port 62150 ssh2
+Dec 17 07:21:53 auth-01 sshd[5628]: Connection closed by authenticating user test 198.51.100.231 port 63587 [preauth]
+Dec 17 07:24:45 auth-01 sshd[4838]: Invalid user git from 198.51.100.223 port 53535
+Dec 17 07:25:37 auth-01 sshd[4241]: Invalid user root from 198.51.100.205 port 45892
+Dec 17 07:27:06 auth-01 sshd[7631]: Invalid user git from 198.51.100.208 port 62036
+Dec 17 07:28:43 auth-01 sshd[8505]: Connection closed by authenticating user admin 203.0.113.166 port 43246 [preauth]
+Dec 17 07:40:34 auth-01 sshd[8783]: Failed password for invalid user git from 198.51.100.207 port 51078 ssh2
+Dec 17 07:56:16 db-01 sshd[4485]: pam_unix(sshd:session): session closed for user t.keller
+Dec 17 08:10:08 auth-01 sshd[1986]: Failed password for invalid user git from 203.0.113.148 port 55672 ssh2
+Dec 17 08:12:11 auth-01 sshd[2762]: Invalid user test from 203.0.113.150 port 58247
+Dec 17 08:14:16 auth-01 sshd[1559]: Failed password for invalid user root from 198.51.100.216 port 60399 ssh2
+Dec 17 08:20:42 auth-01 sshd[2029]: Failed password for invalid user www from 198.51.100.225 port 54159 ssh2
+Dec 17 08:22:44 auth-01 sshd[4348]: Failed password for invalid user postgres from 203.0.113.174 port 36515 ssh2
+Dec 17 08:26:02 auth-01 sshd[3818]: Connection closed by authenticating user www 203.0.113.141 port 43011 [preauth]
+Dec 17 08:28:14 auth-01 sshd[5984]: Failed password for invalid user ubuntu from 203.0.113.160 port 35301 ssh2
+Dec 17 08:44:16 web-02 sshd[4625]: Disconnected from invalid user www 203.0.113.160 port 58410 [preauth]
+Dec 17 08:53:54 web-02 sshd[2747]: Disconnected from invalid user test 198.51.100.223 port 42847 [preauth]
+Dec 17 08:54:46 auth-01 sshd[6323]: Failed password for invalid user ftpuser from 203.0.113.144 port 60111 ssh2
+Dec 17 08:57:49 web-02 sshd[6584]: Disconnected from invalid user ubuntu 203.0.113.166 port 52138 [preauth]
+Dec 17 09:22:14 auth-01 sshd[7889]: Invalid user git from 198.51.100.205 port 53884
+Dec 17 09:24:48 auth-01 sshd[8070]: Failed password for invalid user test from 198.51.100.206 port 44953 ssh2
+Dec 17 09:29:46 auth-01 sshd[4949]: Failed password for invalid user postgres from 203.0.113.168 port 48218 ssh2
+Dec 17 09:51:00 db-01 sshd[4412]: Accepted publickey for m.kovac from 192.0.2.31 port 52144 ssh2: ED25519 SHA256:KKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKKK
+Dec 17 09:52:31 auth-01 sshd[2170]: Failed password for invalid user oracle from 203.0.113.159 port 36841 ssh2
+Dec 17 10:08:16 auth-01 sshd[8218]: Failed password for invalid user ubuntu from 198.51.100.209 port 59685 ssh2
+Dec 17 10:27:00 auth-01 sshd[4742]: Connection closed by authenticating user oracle 198.51.100.212 port 43445 [preauth]
+Dec 17 10:33:03 auth-01 sshd[3293]: Failed password for invalid user admin from 203.0.113.167 port 41218 ssh2
+Dec 17 10:41:37 auth-01 sshd[5725]: Failed password for invalid user root from 203.0.113.160 port 50609 ssh2
+Dec 17 10:45:32 auth-01 sshd[7523]: Connection closed by authenticating user www 203.0.113.147 port 51589 [preauth]
+Dec 17 10:47:28 db-01 sshd[8351]: Accepted publickey for s.haugen from 192.0.2.10 port 56404 ssh2: ED25519 SHA256:OaMPrl773VPnTGCM7I66b5kPbd4/y0IzyREUjtNwjF4
+Dec 17 10:47:29 db-01 sshd[8351]: pam_unix(sshd:session): session opened for user s.haugen by (uid=0)
+Dec 17 10:48:30 auth-01 sshd[8347]: Failed password for invalid user postgres from 198.51.100.209 port 58569 ssh2
+Dec 17 11:08:28 db-01 sshd[8351]: pam_unix(sshd:session): session closed for user s.haugen
+Dec 17 11:11:40 auth-01 sshd[2241]: Failed password for invalid user test from 203.0.113.172 port 37972 ssh2
+Dec 17 11:23:59 auth-01 sshd[1087]: Failed password for invalid user www from 198.51.100.226 port 35699 ssh2
+Dec 17 11:29:16 auth-01 sshd[4146]: Failed password for invalid user root from 203.0.113.140 port 47520 ssh2
+Dec 17 11:56:36 auth-01 sshd[7910]: Failed password for invalid user pi from 203.0.113.143 port 41291 ssh2
+Dec 17 12:11:35 auth-01 sshd[7685]: Failed password for invalid user admin from 198.51.100.214 port 43908 ssh2
+Dec 17 12:18:54 auth-01 sshd[7559]: Accepted publickey for s.haugen from 192.0.2.10 port 43261 ssh2: ED25519 SHA256:Do9QwX4Svgi+Br8qyWZo/+DIlmzDyFSlAJgosuVaowj
+Dec 17 12:18:55 auth-01 sshd[7559]: pam_unix(sshd:session): session opened for user s.haugen by (uid=0)
+Dec 17 12:20:07 auth-01 sshd[5213]: Failed password for invalid user ubuntu from 203.0.113.173 port 39114 ssh2
+Dec 17 12:22:52 auth-01 sshd[6133]: Accepted publickey for t.keller from 192.0.2.10 port 45559 ssh2: ED25519 SHA256:hQUZMfctV+HsQALuVPyJUB7sSGW9T4DKwJh3+lh+8yO
+Dec 17 12:22:53 auth-01 sshd[6133]: pam_unix(sshd:session): session opened for user t.keller by (uid=0)
+Dec 17 12:23:44 auth-01 sshd[3711]: Failed password for invalid user postgres from 198.51.100.205 port 63185 ssh2
+Dec 17 12:25:22 auth-01 sshd[7185]: Failed password for invalid user oracle from 198.51.100.200 port 47705 ssh2
+Dec 17 12:29:54 auth-01 sshd[7559]: pam_unix(sshd:session): session closed for user s.haugen
+Dec 17 12:35:33 auth-01 sshd[3787]: Invalid user ubuntu from 203.0.113.173 port 51693
+Dec 17 12:39:52 auth-01 sshd[6133]: pam_unix(sshd:session): session closed for user t.keller
+Dec 17 12:42:25 auth-01 sshd[2451]: Failed password for invalid user ftpuser from 198.51.100.214 port 56161 ssh2
+Dec 17 13:11:34 auth-01 sshd[5665]: Invalid user pi from 198.51.100.223 port 45520
+Dec 17 13:24:49 auth-01 sshd[5294]: Connection closed by authenticating user www 198.51.100.226 port 63883 [preauth]
+Dec 17 13:35:21 auth-01 sshd[8929]: Failed password for invalid user oracle from 198.51.100.209 port 62320 ssh2
+Dec 17 13:43:56 auth-01 sshd[2430]: Failed password for invalid user git from 198.51.100.228 port 39078 ssh2
+Dec 17 13:46:54 auth-01 sshd[8145]: Invalid user git from 203.0.113.161 port 55694
+Dec 17 13:47:06 auth-01 sshd[3072]: Failed password for invalid user pi from 203.0.113.165 port 38271 ssh2
+Dec 17 14:01:50 auth-01 sshd[3737]: Failed password for invalid user ftpuser from 203.0.113.163 port 62657 ssh2
+Dec 17 14:07:09 auth-01 sshd[4591]: Failed password for invalid user postgres from 203.0.113.143 port 43446 ssh2
+Dec 17 14:12:40 auth-01 sshd[5085]: Invalid user ftpuser from 203.0.113.164 port 50006
+Dec 17 14:13:01 web-02 sshd[1036]: Disconnected from invalid user admin 203.0.113.164 port 39528 [preauth]
+Dec 17 14:40:25 auth-01 sshd[1376]: Failed password for invalid user postgres from 203.0.113.141 port 48625 ssh2
+Dec 17 14:42:56 auth-01 sshd[4429]: Connection closed by authenticating user postgres 198.51.100.221 port 63445 [preauth]
+Dec 17 15:04:27 auth-01 sshd[3041]: Accepted publickey for r.okonkwo from 192.0.2.10 port 39351 ssh2: ED25519 SHA256:mWmzh7oaRSFzzvoZwHtRPCS4CjNVh9JgBRvH7qg5rf7
+Dec 17 15:04:28 auth-01 sshd[3041]: pam_unix(sshd:session): session opened for user r.okonkwo by (uid=0)
+Dec 17 15:07:27 auth-01 sshd[3041]: pam_unix(sshd:session): session closed for user r.okonkwo
+Dec 17 15:08:00 db-01 sshd[4412]: pam_unix(sshd:session): session closed for user m.kovac
+Dec 17 15:12:15 auth-01 sshd[6594]: Invalid user oracle from 198.51.100.219 port 64103
+Dec 17 15:19:11 auth-01 sshd[2726]: Failed password for invalid user postgres from 198.51.100.227 port 37464 ssh2
+Dec 17 15:34:48 auth-01 sshd[2068]: Invalid user www from 203.0.113.149 port 62386
+Dec 17 15:45:40 auth-01 sshd[6154]: Failed password for invalid user root from 203.0.113.148 port 61923 ssh2
+Dec 17 15:55:58 auth-01 sshd[5987]: Failed password for invalid user test from 203.0.113.155 port 54092 ssh2
+Dec 17 16:10:17 db-01 sshd[4077]: Accepted publickey for p.zawadzki from 192.0.2.10 port 51466 ssh2: ED25519 SHA256:3Nj3ueYb+1ZdiO14/43GC634XlLCZsxVJkoXP2me11s
+Dec 17 16:10:18 db-01 sshd[4077]: pam_unix(sshd:session): session opened for user p.zawadzki by (uid=0)
+Dec 17 16:17:45 auth-01 sshd[1715]: Invalid user oracle from 203.0.113.149 port 56904
+Dec 17 16:32:32 auth-01 sshd[7812]: Failed password for invalid user git from 203.0.113.141 port 52191 ssh2
+Dec 17 16:34:32 auth-01 sshd[4206]: Connection closed by authenticating user www 203.0.113.175 port 64253 [preauth]
+Dec 17 16:36:21 auth-01 sshd[5778]: Invalid user www from 203.0.113.161 port 54678
+Dec 17 16:40:17 db-01 sshd[4077]: pam_unix(sshd:session): session closed for user p.zawadzki
+Dec 17 17:17:38 auth-01 sshd[1744]: Invalid user admin from 203.0.113.163 port 50120
+Dec 17 17:17:55 auth-01 sshd[7412]: Failed password for invalid user oracle from 203.0.113.153 port 42506 ssh2
+Dec 17 17:23:09 auth-01 sshd[5461]: Invalid user ubuntu from 198.51.100.217 port 54508
+Dec 17 17:24:30 auth-01 sshd[4444]: Failed password for invalid user root from 203.0.113.150 port 50118 ssh2
+Dec 17 17:30:05 auth-01 sshd[4386]: Failed password for invalid user www from 203.0.113.157 port 33071 ssh2
+Dec 17 17:30:34 auth-01 sshd[7836]: Failed password for invalid user oracle from 198.51.100.217 port 34953 ssh2
+Dec 17 17:30:48 auth-01 sshd[5924]: Failed password for invalid user ftpuser from 203.0.113.175 port 56819 ssh2
+Dec 17 17:40:32 auth-01 sshd[7596]: Failed password for invalid user ubuntu from 203.0.113.149 port 43106 ssh2
+Dec 17 17:44:02 auth-01 sshd[7966]: Invalid user www from 203.0.113.142 port 61100
+Dec 17 17:48:41 auth-01 sshd[8621]: Connection closed by authenticating user git 203.0.113.144 port 37958 [preauth]
+Dec 17 17:53:02 auth-01 sshd[5894]: Invalid user ftpuser from 198.51.100.216 port 44420
+Dec 17 17:55:02 auth-01 sshd[1562]: Failed password for invalid user git from 198.51.100.220 port 34062 ssh2
+Dec 17 18:06:13 auth-01 sshd[1711]: Invalid user oracle from 203.0.113.156 port 53544
+Dec 17 18:06:31 auth-01 sshd[7393]: Failed password for invalid user root from 198.51.100.201 port 37868 ssh2
+Dec 17 18:06:59 auth-01 sshd[4385]: Connection closed by authenticating user oracle 198.51.100.224 port 39091 [preauth]
+Dec 17 18:07:54 auth-01 sshd[2866]: Failed password for invalid user ubuntu from 198.51.100.219 port 64005 ssh2
+Dec 17 18:09:01 auth-01 sshd[7242]: Failed password for invalid user git from 198.51.100.218 port 58124 ssh2
+Dec 17 18:09:56 auth-01 sshd[909]: Failed password for invalid user admin from 198.51.100.222 port 50205 ssh2
+Dec 17 18:11:21 auth-01 sshd[1998]: Invalid user test from 198.51.100.220 port 57258
+Dec 17 18:14:21 auth-01 sshd[3426]: Failed password for invalid user pi from 203.0.113.165 port 35330 ssh2
+Dec 17 18:16:28 auth-01 sshd[3530]: Failed password for invalid user www from 203.0.113.149 port 45630 ssh2
+Dec 17 18:27:03 auth-01 sshd[6879]: Invalid user www from 203.0.113.148 port 51507
+Dec 17 18:32:59 auth-01 sshd[8991]: Failed password for invalid user ftpuser from 198.51.100.225 port 62038 ssh2
+Dec 17 18:41:37 auth-01 sshd[1838]: Failed password for invalid user admin from 198.51.100.211 port 57383 ssh2
+Dec 17 18:44:20 auth-01 sshd[8261]: Invalid user oracle from 203.0.113.162 port 41124
+Dec 17 18:59:38 auth-01 sshd[1767]: Failed password for invalid user oracle from 203.0.113.167 port 38971 ssh2
+Dec 17 19:03:37 auth-01 sshd[4282]: Invalid user ubuntu from 203.0.113.171 port 56937
+Dec 17 19:06:01 auth-01 sshd[7095]: Failed password for invalid user pi from 203.0.113.168 port 50420 ssh2
+Dec 17 19:15:25 auth-01 sshd[3952]: Invalid user git from 203.0.113.174 port 42993
+Dec 17 19:23:20 auth-01 sshd[8578]: Connection closed by authenticating user oracle 198.51.100.228 port 64103 [preauth]
+Dec 17 19:25:28 auth-01 sshd[6587]: Failed password for invalid user root from 198.51.100.227 port 54907 ssh2
+Dec 17 19:30:18 auth-01 sshd[4493]: Failed password for invalid user admin from 198.51.100.210 port 59393 ssh2
+Dec 17 19:41:56 auth-01 sshd[3249]: Failed password for invalid user test from 198.51.100.205 port 53115 ssh2
+Dec 17 19:49:53 auth-01 sshd[3772]: Connection closed by authenticating user pi 198.51.100.200 port 52961 [preauth]
+Dec 17 19:51:27 auth-01 sshd[5866]: Connection closed by authenticating user pi 203.0.113.172 port 59887 [preauth]
+Dec 17 19:52:30 auth-01 sshd[3014]: Failed password for invalid user ftpuser from 203.0.113.171 port 62545 ssh2
+Dec 17 20:04:34 auth-01 sshd[4508]: Connection closed by authenticating user pi 203.0.113.164 port 62438 [preauth]
+Dec 17 20:11:59 auth-01 sshd[2410]: Failed password for invalid user ftpuser from 198.51.100.223 port 52210 ssh2
+Dec 17 20:12:31 auth-01 sshd[3072]: Failed password for invalid user test from 203.0.113.145 port 40736 ssh2
+Dec 17 20:17:39 auth-01 sshd[8245]: Failed password for invalid user oracle from 203.0.113.159 port 55341 ssh2
+Dec 17 20:23:55 auth-01 sshd[6681]: Failed password for invalid user admin from 198.51.100.224 port 56133 ssh2
+Dec 17 20:43:38 auth-01 sshd[3918]: Failed password for invalid user pi from 198.51.100.230 port 56986 ssh2
+Dec 17 20:50:59 auth-01 sshd[3091]: Invalid user oracle from 198.51.100.225 port 33457
+Dec 17 20:57:04 auth-01 sshd[6277]: Invalid user postgres from 198.51.100.201 port 59656
+Dec 17 21:02:45 auth-01 sshd[2771]: Failed password for invalid user git from 198.51.100.216 port 44486 ssh2
+Dec 17 21:04:48 auth-01 sshd[5845]: Failed password for invalid user ftpuser from 198.51.100.205 port 33359 ssh2
+Dec 17 21:10:15 auth-01 sshd[6700]: Failed password for invalid user test from 198.51.100.226 port 34142 ssh2
+Dec 17 21:11:58 web-02 sshd[2324]: Disconnected from invalid user test 198.51.100.207 port 47145 [preauth]
+Dec 17 21:17:53 web-02 sshd[8593]: Disconnected from invalid user oracle 198.51.100.210 port 37734 [preauth]
+Dec 17 21:30:06 auth-01 sshd[1076]: Invalid user admin from 203.0.113.166 port 53368
+Dec 17 21:37:10 auth-01 sshd[5252]: Failed password for invalid user test from 198.51.100.202 port 48914 ssh2
+Dec 17 21:40:16 auth-01 sshd[5909]: Invalid user git from 198.51.100.209 port 52849
+Dec 17 21:46:01 auth-01 sshd[4558]: Invalid user admin from 198.51.100.213 port 63592
+Dec 17 21:46:08 auth-01 sshd[3128]: Failed password for invalid user postgres from 203.0.113.147 port 42267 ssh2
+Dec 17 21:59:37 auth-01 sshd[6946]: Invalid user oracle from 203.0.113.175 port 63092
+Dec 17 22:04:13 auth-01 sshd[2478]: Failed password for invalid user root from 198.51.100.203 port 46847 ssh2
+Dec 17 22:11:25 auth-01 sshd[7050]: Failed password for invalid user test from 203.0.113.156 port 38699 ssh2
+Dec 17 22:20:19 web-02 sshd[6283]: Disconnected from invalid user test 198.51.100.228 port 51945 [preauth]
+Dec 17 22:29:26 auth-01 sshd[8905]: Failed password for invalid user www from 198.51.100.211 port 36977 ssh2
+Dec 17 22:36:16 auth-01 sshd[5772]: Failed password for invalid user ubuntu from 198.51.100.212 port 64480 ssh2
+Dec 17 22:36:36 auth-01 sshd[7447]: Connection closed by authenticating user git 198.51.100.205 port 52796 [preauth]
+Dec 17 22:48:29 auth-01 sshd[4657]: Failed password for invalid user test from 198.51.100.202 port 33418 ssh2
+Dec 17 23:02:30 auth-01 sshd[8771]: Failed password for invalid user root from 203.0.113.142 port 41807 ssh2
+Dec 17 23:07:21 auth-01 sshd[6168]: Failed password for invalid user git from 203.0.113.165 port 34263 ssh2
+Dec 17 23:13:42 web-02 sshd[5932]: Disconnected from invalid user root 203.0.113.163 port 49072 [preauth]
+Dec 17 23:18:16 auth-01 sshd[6389]: Connection closed by authenticating user root 203.0.113.148 port 49289 [preauth]
+Dec 17 23:27:07 auth-01 sshd[5127]: Invalid user oracle from 203.0.113.144 port 49571
+Dec 17 23:28:36 auth-01 sshd[8347]: Failed password for invalid user ftpuser from 203.0.113.175 port 33050 ssh2
+Dec 17 23:38:00 auth-01 sshd[7031]: Invalid user ubuntu from 203.0.113.171 port 57476
+Dec 17 23:39:46 auth-01 sshd[4740]: Failed password for invalid user ubuntu from 198.51.100.211 port 59090 ssh2
+Dec 17 23:48:40 auth-01 sshd[5330]: Failed password for invalid user test from 198.51.100.227 port 36313 ssh2
+Dec 17 23:56:20 web-02 sshd[8938]: Disconnected from invalid user postgres 203.0.113.150 port 36104 [preauth]
+Dec 17 04:02:11 auth-01 sshd[24188]: Failed password for invalid user

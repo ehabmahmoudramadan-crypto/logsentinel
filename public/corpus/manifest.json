@@ -1,0 +1,32 @@
+{
+  "tenant": "ashgrove-logistics",
+  "generated_by": "research/generate_corpus.py",
+  "seed": 20261218,
+  "day_start": "2026-12-17T00:00:00Z",
+  "day_end": "2026-12-18T00:00:00Z",
+  "timezone": "UTC",
+  "files": [
+    {
+      "path": "auth.jsonl",
+      "source": "idp",
+      "format": "jsonl",
+      "events": 149,
+      "description": "Identity provider: sign-ins, MFA challenges and role changes."
+    },
+    {
+      "path": "sshd.log",
+      "source": "sshd",
+      "format": "syslog",
+      "events": 301,
+      "description": "Four Linux hosts: sshd authentication lines."
+    },
+    {
+      "path": "nginx-access.log",
+      "source": "nginx",
+      "format": "combined",
+      "events": 3776,
+      "description": "One web tier: nginx combined format with request time."
+    }
+  ],
+  "expected_parse_errors": 2
+}
