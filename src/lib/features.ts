@@ -216,7 +216,8 @@ export function computeFeatures(
 
 /** A linear model exported from scikit-learn, applied by hand in the browser. */
 export interface LinearModel {
-  featureNames: string[];
+  featureNames?: string[];
+  feature_names?: string[];
   mean: number[];
   scale: number[];
   coef: number[];
