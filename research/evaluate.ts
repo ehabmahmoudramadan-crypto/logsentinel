@@ -3,7 +3,7 @@ import { join } from 'node:path';
 import { computeFeatures, scoreRow, type LinearModel } from '../src/lib/features';
 import { RULES, runRules } from '../src/lib/rules';
 import type { Alert } from '../src/lib/types';
-import { campaignOf, loadDataset } from './dataset.node';
+import { loadDataset } from './dataset.node';
 
 // The evaluation harness. Everything the research page shows is computed here,
 // from the committed corpus, the committed rule set and the committed model
@@ -42,7 +42,6 @@ const foldsPayload = JSON.parse(readFileSync(join(ART, 'folds.json'), 'utf8')) a
   fold_of_event: Record<string, number>;
 };
 
-const campaign = campaignOf(groundTruth);
 const events = corpus.events;
 const features = computeFeatures(events, reputation);
 const featureById = new Map(features.map((row) => [row.id, row.features]));
@@ -152,6 +151,10 @@ const campaignTable = groundTruth.campaigns.map((c) => {
     ...ids.map((id) => events.find((event) => event.id === id)?.ts ?? Number.POSITIVE_INFINITY),
   );
   const firstAlert = ruleAlerts.filter((alert) => alert.evidence.some((id) => ids.includes(id)))[0];
+  const clockOf = (ts: number) => {
+    const at = new Date(ts);
+    return `${String(at.getUTCHours()).padStart(2, '0')}:${String(at.getUTCMinutes()).padStart(2, '0')}`;
+  };
   return {
     id: c.id,
     name: c.name,
@@ -166,6 +169,7 @@ const campaignTable = groundTruth.campaigns.map((c) => {
       firstAlert && Number.isFinite(firstAttackTs)
         ? Math.round((firstAlert.ts - firstAttackTs) / 1000)
         : null,
+    first_alert_clock: firstAlert ? clockOf(firstAlert.ts) : null,
   };
 });
 
@@ -203,7 +207,7 @@ const results = {
     })(),
   },
   model: {
-    features: model.feature_names,
+    features: model.feature_names ?? model.featureNames ?? [],
     threshold,
     runs: folds.length,
     design: 'leave one campaign out',

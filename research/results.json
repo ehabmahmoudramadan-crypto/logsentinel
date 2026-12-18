@@ -283,7 +283,8 @@
       "rule_caught": 90,
       "ml_caught": 12,
       "hybrid_caught": 90,
-      "first_alert_seconds": 0
+      "first_alert_seconds": 0,
+      "first_alert_clock": "03:12"
     },
     {
       "id": "C2",
@@ -304,7 +305,8 @@
       "rule_caught": 11,
       "ml_caught": 20,
       "hybrid_caught": 20,
-      "first_alert_seconds": 0
+      "first_alert_seconds": 0,
+      "first_alert_clock": "08:41"
     },
     {
       "id": "C3",
@@ -323,7 +325,8 @@
       "rule_caught": 3,
       "ml_caught": 0,
       "hybrid_caught": 3,
-      "first_alert_seconds": 0
+      "first_alert_seconds": 0,
+      "first_alert_clock": "11:02"
     },
     {
       "id": "C4",
@@ -344,7 +347,8 @@
       "rule_caught": 10,
       "ml_caught": 13,
       "hybrid_caught": 13,
-      "first_alert_seconds": 0
+      "first_alert_seconds": 0,
+      "first_alert_clock": "14:05"
     },
     {
       "id": "C5",
@@ -363,7 +367,8 @@
       "rule_caught": 60,
       "ml_caught": 14,
       "hybrid_caught": 60,
-      "first_alert_seconds": 0
+      "first_alert_seconds": 0,
+      "first_alert_clock": "19:30"
     },
     {
       "id": "C6",
@@ -383,7 +388,8 @@
       "rule_caught": 8,
       "ml_caught": 8,
       "hybrid_caught": 8,
-      "first_alert_seconds": 0
+      "first_alert_seconds": 0,
+      "first_alert_clock": "21:05"
     },
     {
       "id": "C7",
@@ -401,7 +407,8 @@
       "rule_caught": 1,
       "ml_caught": 0,
       "hybrid_caught": 1,
-      "first_alert_seconds": 0
+      "first_alert_seconds": 0,
+      "first_alert_clock": "02:38"
     },
     {
       "id": "C8",
@@ -415,7 +422,8 @@
       "rule_caught": 0,
       "ml_caught": 24,
       "hybrid_caught": 24,
-      "first_alert_seconds": null
+      "first_alert_seconds": null,
+      "first_alert_clock": null
     }
   ],
   "rules_table": [
