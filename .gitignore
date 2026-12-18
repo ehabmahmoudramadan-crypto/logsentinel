@@ -8,3 +8,5 @@ __pycache__/
 .venv/
 screenshots/
 tsconfig.tsbuildinfo
+public/model.json
+public/research.json
