@@ -8,8 +8,9 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview --port 4173",
     "test": "vitest run",
-    "research": "node scripts/research.mjs",
-    "typecheck": "tsc -b --noEmit"
+    "research": "node scripts/run-ts.mjs research/evaluate.ts",
+    "typecheck": "tsc -b --noEmit",
+    "features": "node scripts/run-ts.mjs research/build-features.ts"
   },
   "dependencies": {
     "react": "^18.3.1",
