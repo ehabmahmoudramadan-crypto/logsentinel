@@ -594,3 +594,63 @@ code { font-family: var(--mono); font-size: 0.95em; color: var(--fg); }
 }
 
 .marker:nth-child(even) { bottom: 14px; }
+
+/* ---------- motion and touch states ---------- */
+
+.button, .tab, .segmented button, .rule-chip, .case-item, .ledger-row, .event-row,
+.facet-row, select, .search, .link, .repo {
+  transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease,
+    box-shadow 140ms ease, transform 90ms ease;
+}
+
+.button:active, .tab:active, .segmented button:active, .rule-chip:active, .case-item:active { transform: translateY(1px); }
+.ledger-row:active, .event-row:active { background: var(--panel-3); }
+.facet-row:hover { color: #eef3f8; }
+select:hover, .search:hover { border-color: var(--line-2); background: var(--panel-2); }
+select:focus-visible, .search:focus-visible, .toggle input:focus-visible { outline: 2px solid var(--action); outline-offset: 1px; }
+
+.view { animation: view-in 200ms ease-out both; }
+.ledger-row, .event-row, .case-item { animation: row-in 240ms ease-out both; }
+
+.hero-number { animation: pop-in 420ms cubic-bezier(0.2, 0.9, 0.2, 1) both; }
+
+@keyframes view-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+@keyframes row-in { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: none; } }
+@keyframes pop-in { from { opacity: 0; transform: scale(0.92); } to { opacity: 1; transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .view, .ledger-row, .event-row, .case-item, .hero-number { animation: none; }
+  .button:active, .tab:active, .segmented button:active, .rule-chip:active, .case-item:active { transform: none; }
+}
+
+/* ---------- narrow screens ---------- */
+
+.view.events, .research { overflow-x: auto; }
+.research-block .panel-body { overflow-x: auto; }
+.ledger { overflow: auto; }
+
+@media (max-width: 860px) {
+  .appbar { flex-wrap: wrap; height: auto; padding: 8px 12px; gap: 8px; }
+  .tabs { overflow-x: auto; }
+  .hero { padding: 18px 14px 14px; }
+  .hero-line { font-size: 17px; }
+  .hero-number { font-size: 64px; }
+  .spectrum svg { height: 96px; }
+  .spectrum-markers { display: none; }
+  .console-grid { grid-template-columns: 1fr; }
+  .detail, .facets { border-left: 0; border-top: 1px solid var(--line); }
+  .case-grid { grid-template-columns: 1fr; }
+  .case-facts { grid-template-columns: 1fr; }
+  .rejects li { grid-template-columns: 1fr; }
+  .ledger-table, .event-table, .research-table { min-width: 640px; }
+  .statusbar { flex-wrap: wrap; height: auto; padding: 6px 12px; gap: 8px; }
+}
+
+@media (max-width: 860px) {
+  /* on a phone the summary column is the one to drop: time, rule, entity, count still triage */
+  .ledger-table th:nth-child(4), .ledger-table td:nth-child(4),
+  .ledger-table th:nth-child(6), .ledger-table td:nth-child(6) { display: none; }
+  .ledger-table { min-width: 0; }
+  .event-table th:nth-child(6), .event-table td:nth-child(6),
+  .event-table th:nth-child(8), .event-table td:nth-child(8) { display: none; }
+}

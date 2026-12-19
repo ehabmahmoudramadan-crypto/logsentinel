@@ -63,6 +63,24 @@ export default function ConsoleView({
   const [cursor, setCursor] = useState<number | null>(null);
   const [playing, setPlaying] = useState(false);
   const [speed, setSpeed] = useState(900);
+  const [shown, setShown] = useState(0);
+
+  useEffect(() => {
+    const target = day.alerts.length;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setShown(target);
+      return;
+    }
+    let frame = 0;
+    const started = performance.now();
+    const step = (now: number) => {
+      const progress = Math.min(1, (now - started) / 520);
+      setShown(Math.round(target * progress));
+      if (progress < 1) frame = requestAnimationFrame(step);
+    };
+    frame = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(frame);
+  }, [day.alerts.length]);
   const timer = useRef<number | null>(null);
 
   const start = day.events[0]?.ts ?? 0;
@@ -175,7 +193,7 @@ export default function ConsoleView({
     <div className="view console">
       <section className="hero">
         <div className="hero-figure">
-          <span className="hero-number">{day.alerts.length}</span>
+          <span className="hero-number">{shown}</span>
           <span className="hero-label">alerts</span>
         </div>
         <div className="hero-body">
