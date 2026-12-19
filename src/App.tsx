@@ -154,8 +154,11 @@ export default function App() {
             <h1>Parsing three log sources</h1>
             <p className="view-note">
               sshd, nginx and the identity provider, then ten rules and the exported model over the result. All of it
-              in this tab.
+              in this tab, on this machine.
             </p>
+            <div className="boot-bar" role="progressbar" aria-label="loading the corpus">
+              <span />
+            </div>
           </div>
         ) : view === 'console' ? (
           <ConsoleView
