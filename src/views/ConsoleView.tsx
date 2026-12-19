@@ -131,6 +131,13 @@ export default function ConsoleView({
     (alert) => !alert.evidence.some((id) => day.groundTruth.attack_event_ids.includes(id)),
   ).length;
 
+  function moveSelection(delta: number) {
+    if (groups.length === 0) return;
+    const current = groups.findIndex((group) => group.key === selected?.key);
+    const next = groups[Math.min(groups.length - 1, Math.max(0, current + delta))];
+    if (next) onSelect(next.alerts[0].id);
+  }
+
   function toggleRule(id: string) {
     setRuleFilter((current) => {
       const next = new Set(current);
@@ -254,11 +261,23 @@ export default function ConsoleView({
           </div>
         </aside>
 
-        <section className="ledger">
+        <section
+          className="ledger"
+          onKeyDown={(event) => {
+            if (event.key === 'ArrowDown' || event.key === 'j') {
+              event.preventDefault();
+              moveSelection(1);
+            }
+            if (event.key === 'ArrowUp' || event.key === 'k') {
+              event.preventDefault();
+              moveSelection(-1);
+            }
+          }}
+        >
           <p className="panel-label">
             Alerts
             <span>
-              {groups.length} rows · {visible.length} alerts
+              {groups.length} rows · {visible.length} alerts · ↑↓ moves
             </span>
           </p>
           {groups.length === 0 ? (
