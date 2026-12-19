@@ -1,5 +1,4 @@
 import { useMemo } from 'react';
-import { num } from '../lib/format';
 import type { Alert, SentinelEvent, Severity } from '../lib/types';
 
 export function SeverityTag({ severity }: { severity: Severity }) {
@@ -29,15 +28,27 @@ const SEVERITY_RANK: Record<Severity, number> = { low: 0, medium: 1, high: 2, cr
 const BIN_MS = 5 * 60_000;
 const BINS = 288;
 
-/** The day as a timeline: everything that arrived, and what fired on it. */
-export function Histogram({
+export interface SpectrumMarker {
+  id: string;
+  label: string;
+  ts: number;
+  severity: Severity;
+}
+
+/**
+ * The day as one strip: every five minutes a column, every alert a solid block.
+ * This is the picture an analyst reads before touching a table.
+ */
+export function DaySpectrum({
   events,
   alerts,
+  markers,
   start,
   cursor,
 }: {
   events: SentinelEvent[];
   alerts: Alert[];
+  markers: SpectrumMarker[];
   start: number;
   cursor: number | null;
 }) {
@@ -56,25 +67,53 @@ export function Histogram({
     return { volume, fired, peak: Math.max(1, ...volume) };
   }, [events, alerts, start]);
 
-  const width = 960;
-  const height = 54;
+  const width = 1440;
+  const height = 132;
   const barWidth = width / BINS;
+  const bandTop = 26;
 
   return (
-    <figure className="histogram">
+    <figure className="spectrum">
+      <div className="spectrum-markers">
+        {markers.map((marker) => (
+          <span
+            key={marker.id}
+            className={`marker sev-text-${marker.severity}`}
+            style={{ left: `${((marker.ts - start) / (BINS * BIN_MS)) * 100}%` }}
+          >
+            <i />
+            {marker.label}
+          </span>
+        ))}
+      </div>
       <svg viewBox={`0 0 ${width} ${height}`} preserveAspectRatio="none" role="img" aria-label="Event volume and alerts across the day">
-        <line x1={0} x2={width} y1={height - 1} y2={height - 1} className="grid-line" />
+        <defs>
+          <linearGradient id="vol" x1="0" y1="1" x2="0" y2="0">
+            <stop offset="0%" stopColor="#2b3a48" />
+            <stop offset="100%" stopColor="#4a6577" />
+          </linearGradient>
+        </defs>
+        {[0.25, 0.5, 0.75].map((f) => (
+          <line
+            key={f}
+            x1={0}
+            x2={width}
+            y1={bandTop + (height - bandTop) * f}
+            y2={bandTop + (height - bandTop) * f}
+            className="spectrum-grid"
+          />
+        ))}
         {volume.map((count, i) => {
-          // square-rooted so a quiet hour stays visible next to a burst
-          const h = Math.sqrt(count / peak) * (height - 12);
+          const h = Math.sqrt(count / peak) * (height - bandTop - 4);
           return (
             <rect
               key={i}
               x={i * barWidth + 0.3}
               y={height - h}
-              width={Math.max(0.7, barWidth - 0.7)}
+              width={Math.max(0.8, barWidth - 0.8)}
               height={h}
-              className="volume-bar"
+              className="spectrum-bar"
+              style={{ animationDelay: `${Math.round((i / BINS) * 420)}ms` }}
             />
           );
         })}
@@ -84,9 +123,10 @@ export function Histogram({
               key={`a-${i}`}
               x={i * barWidth}
               y={0}
-              width={Math.max(1.6, barWidth)}
-              height={5}
-              className={`alert-tick sev-fill-${severity}`}
+              width={Math.max(2.2, barWidth)}
+              height={bandTop - 6}
+              className={`spectrum-alert sev-fill-${severity}`}
+              style={{ animationDelay: `${Math.round((i / BINS) * 420)}ms` }}
             />
           ) : null,
         )}
@@ -100,15 +140,11 @@ export function Histogram({
           />
         ) : null}
       </svg>
-      <div className="histogram-axis">
-        {[0, 6, 12, 18, 24].map((hour) => (
-          <span key={hour}>{String(hour).padStart(2, '0')}:00</span>
+      <div className="spectrum-axis">
+        {[0, 3, 6, 9, 12, 15, 18, 21, 24].map((hour) => (
+          <span key={hour}>{String(hour).padStart(2, '0')}</span>
         ))}
       </div>
-      <figcaption>
-        {num(events.length)} events in five-minute bins, height square-rooted so a quiet hour stays visible. The strip
-        along the top is what the rules fired on.
-      </figcaption>
     </figure>
   );
 }

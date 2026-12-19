@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Empty, Histogram, SeverityTag, Stat } from '../components/Bits';
+import { DaySpectrum, Empty, SeverityTag, type SpectrumMarker } from '../components/Bits';
 import type { LoadedDay } from '../lib/corpus';
 import { clock, num, span } from '../lib/format';
 import { describe, lookup } from '../lib/reputation';
-import { RULES } from '../lib/rules';
+import { RULES, RULE_BY_ID } from '../lib/rules';
 import type { Alert, Severity } from '../lib/types';
 
 const SEVERITIES: Severity[] = ['critical', 'high', 'medium', 'low'];
@@ -125,6 +125,30 @@ export default function ConsoleView({
 
   const reputation = reputationIp ? lookup(day.reputation, reputationIp) : null;
 
+  const markers: SpectrumMarker[] = useMemo(() => {
+    const byCampaign = day.groundTruth.labels_by_campaign;
+    const firstTs = (ids: string[]) =>
+      ids.reduce((min, id) => {
+        const event = eventsById.get(id);
+        return event && event.ts < min ? event.ts : min;
+      }, Number.POSITIVE_INFINITY);
+    return day.groundTruth.campaigns
+      .map((campaign) => {
+        const ids = byCampaign[campaign.id] ?? [];
+        const alert = day.alerts.find((item) => item.evidence.some((id) => ids.includes(id)));
+        const ts = firstTs(ids);
+        if (!Number.isFinite(ts)) return null;
+        const rule = alert ? RULE_BY_ID[alert.ruleId] : null;
+        return {
+          id: campaign.id,
+          ts,
+          severity: (alert?.severity ?? 'low') as SpectrumMarker['severity'],
+          label: `${campaign.id} ${rule ? rule.id : 'model'}`,
+        };
+      })
+      .filter((marker): marker is SpectrumMarker => marker !== null);
+  }, [day.groundTruth, day.alerts, eventsById]);
+
   const caught = day.results.rules.campaign_level.caught;
   const planted = day.results.rules.campaign_level.total;
   const withoutGroundTruth = day.alerts.filter(
@@ -149,16 +173,23 @@ export default function ConsoleView({
 
   return (
     <div className="view console">
-      <header className="view-head">
-        <div>
-          <h1>Alert queue</h1>
-          <p className="view-note">
-            One day of identity, SSH and web logs, parsed in this tab. {num(day.alerts.length)} alerts in{' '}
-            {day.incidents.length} cases out of {num(day.events.length)} events. Grouped by rule and entity; the panel on
-            the right keeps the raw lines each alert fired on.
+      <section className="hero">
+        <div className="hero-figure">
+          <span className="hero-number">{day.alerts.length}</span>
+          <span className="hero-label">alerts</span>
+        </div>
+        <div className="hero-body">
+          <p className="hero-line">
+            out of <strong>{num(day.events.length)}</strong> events, in <strong>{day.incidents.length}</strong> cases,
+            over one day at Ashgrove.
+          </p>
+          <p className="hero-sub">
+            Identity, SSH and web logs, parsed in this tab. {day.results.rules.fired_rules} of 10 rules fired;{' '}
+            {caught}/{planted} planted campaigns were found, and {withoutGroundTruth} alert has no planted event behind
+            it.
           </p>
         </div>
-        <div className="replay">
+        <div className="hero-actions replay">
           <button
             type="button"
             className={`button${playing ? ' is-on' : ''}`}
@@ -190,21 +221,15 @@ export default function ConsoleView({
           </label>
           <span className="mono faint">{cursor === null ? 'clock idle' : `${clock(cursor)} UTC`}</span>
         </div>
-      </header>
+      </section>
 
-      <div className="stat-row">
-        <Stat value={num(day.events.length)} label="events parsed" note={`${day.corpus.issues.length} lines rejected`} />
-        <Stat value={String(day.alerts.length)} label="alerts" note={`${day.results.rules.fired_rules} of 10 rules fired`} />
-        <Stat value={String(day.incidents.length)} label="cases" note="alerts sharing an entity" />
-        <Stat
-          value={num(Math.round(day.events.length / Math.max(1, day.alerts.length)))}
-          label="events per alert"
-          note="what an analyst reads past"
-        />
-        <Stat value={`${caught}/${planted}`} label="planted campaigns found" note={`${withoutGroundTruth} alert with no planted event`} />
-      </div>
-
-      <Histogram events={day.events} alerts={day.alerts} start={start} cursor={cursor} />
+      <DaySpectrum
+        events={day.events}
+        alerts={day.alerts}
+        markers={markers}
+        start={start}
+        cursor={cursor}
+      />
 
       <div className="console-grid">
         <aside className="facets">
