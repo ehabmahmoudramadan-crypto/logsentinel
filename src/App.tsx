@@ -7,6 +7,16 @@ import ResearchView from './views/ResearchView';
 
 type View = 'console' | 'events' | 'cases' | 'research';
 
+const VIEW_IDS: View[] = ['console', 'events', 'cases', 'research'];
+
+/** The hash is the address of what you are looking at, so a case can be shared. */
+function readHash(): { view: View; caseId: string | null } {
+  const raw = window.location.hash.replace(/^#\/?/, '');
+  const [first, second] = raw.split('/');
+  const view = (VIEW_IDS as string[]).includes(first) ? (first as View) : 'console';
+  return { view, caseId: second ? decodeURIComponent(second) : null };
+}
+
 const VIEWS: { id: View; label: string }[] = [
   { id: 'console', label: 'Console' },
   { id: 'events', label: 'Events' },
@@ -15,11 +25,28 @@ const VIEWS: { id: View; label: string }[] = [
 ];
 
 export default function App() {
-  const [view, setView] = useState<View>('console');
+  const initial = readHash();
+  const [view, setView] = useState<View>(initial.view);
   const [day, setDay] = useState<LoadedDay | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [selectedAlert, setSelectedAlert] = useState<string | null>(null);
-  const [selectedIncident, setSelectedIncident] = useState<string | null>(null);
+  const [selectedIncident, setSelectedIncident] = useState<string | null>(initial.caseId);
+
+  useEffect(() => {
+    const target =
+      view === 'cases' && selectedIncident ? `#/cases/${encodeURIComponent(selectedIncident)}` : `#/${view}`;
+    if (window.location.hash !== target) window.history.replaceState(null, '', target);
+  }, [view, selectedIncident]);
+
+  useEffect(() => {
+    function onHashChange() {
+      const next = readHash();
+      setView(next.view);
+      if (next.caseId) setSelectedIncident(next.caseId);
+    }
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
 
   useEffect(() => {
     let cancelled = false;
